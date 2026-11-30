@@ -248,6 +248,11 @@
 
                 &.install{
                     background-color: var(--pwa-install-button, var(--background-color-button));
+                    color: var(--pwa-install-button-text, var(--text-color-normal));
+
+                    svg{
+                        fill: currentColor;
+                    }
 
                     .button-text{
                         opacity: 0;
@@ -603,16 +608,16 @@
                 }
             }
             .close{
-                height: 42px;
-                min-width: 42px;
-                margin-inline-end: 14px;
-                margin-top: 14px;
+                height: 30px;
+                min-width: 30px;
+                margin-inline-end: 12px;
+                margin-top: 12px;
 
                 background-color: rgb(var(--base-color) / 80%);
                 border: 1px solid rgb(var(--base-color) / 90%);
 
                 svg{
-                    width: 28px;
+                    width: 16px;
                 }
             }
 

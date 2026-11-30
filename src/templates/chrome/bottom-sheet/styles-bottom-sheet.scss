@@ -47,7 +47,7 @@
 			.button-text, svg{
 				margin: 0 auto;
 			}
-			.check-icon{
+			.collapse-icon{
 				display: none;
 			}
 		}
@@ -146,9 +146,9 @@
 			background: transparent;
 			color: var(--text-color-normal);
 			box-shadow: none;
-			border: 1px solid;
+			border: none;
 
-			.check-icon{
+			.collapse-icon{
 				display: inline;
 
 				fill: var(--text-color-normal);
